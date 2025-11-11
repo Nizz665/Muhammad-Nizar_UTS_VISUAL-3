@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>292</width>
+    <height>286</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>292</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuHalaman_Utama">
+    <property name="title">
+     <string>Halaman Utama</string>
+    </property>
+    <addaction name="actionjenis_ikan"/>
+    <addaction name="actionikan"/>
+    <addaction name="actionalat_tangkap"/>
+    <addaction name="actionkawasan_budidaya"/>
+   </widget>
+   <addaction name="menuHalaman_Utama"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionData_admin">
+   <property name="text">
+    <string>Data admin</string>
+   </property>
+  </action>
+  <action name="actionData_Anggota">
+   <property name="text">
+    <string>Data Anggota</string>
+   </property>
+  </action>
+  <action name="actionjenis_ikan">
+   <property name="text">
+    <string>jenis ikan</string>
+   </property>
+  </action>
+  <action name="actionikan">
+   <property name="text">
+    <string>ikan</string>
+   </property>
+  </action>
+  <action name="actionalat_tangkap">
+   <property name="text">
+    <string>alat tangkap</string>
+   </property>
+  </action>
+  <action name="actionkawasan_budidaya">
+   <property name="text">
+    <string>kawasan budidaya</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
